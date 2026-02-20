@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corrente de Estudos 🔥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">🔥</span>
+          <div>
+            <h1>Corrente de Estudos</h1>
+            <p>Não quebre a sequência!</p>
+          </div>
+        </div>
+        <div class="streak-badge" id="streakBadge">
+          <span class="streak-number" id="streakNumber">0</span>
+          <span class="streak-label">dias seguidos</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-value" id="totalDays">0</span>
+        <span class="stat-label">Total de dias</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-value" id="bestStreak">0</span>
+        <span class="stat-label">Melhor sequência</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-value" id="monthProgress">0%</span>
+        <span class="stat-label">Este mês</span>
+      </div>
+    </div>
+
+    <!-- Calendar -->
+    <main class="calendar-section">
+      <div class="calendar-nav">
+        <button class="nav-btn" id="prevMonth" onclick="changeMonth(-1)">&#8592;</button>
+        <h2 class="calendar-title" id="calendarTitle"></h2>
+        <button class="nav-btn" id="nextMonth" onclick="changeMonth(1)">&#8594;</button>
+      </div>
+
+      <div class="weekdays">
+        <span>Dom</span>
+        <span>Seg</span>
+        <span>Ter</span>
+        <span>Qua</span>
+        <span>Qui</span>
+        <span>Sex</span>
+        <span>Sáb</span>
+      </div>
+
+      <div class="calendar-grid" id="calendarGrid"></div>
+    </main>
+
+    <!-- Motivation -->
+    <div class="motivation-bar" id="motivationBar">
+      <span id="motivationText"></span>
+    </div>
+
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
